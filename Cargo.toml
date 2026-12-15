@@ -1,0 +1,15 @@
+[package]
+name = "nyc-taxi-fare"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.98.1"
+authors = ["Ben Samarji <bensamarji5637@gmail.com>"]
+license = "MIT"
+description = "NYC TaxiFare is a CLI that turns recurring NYC Taxi and Limousine Commission (TLC) Yellow Taxi trip releases into queryable datasets."
+readme = "README.md"
+
+[[bin]]
+name = "taxifare"
+path = "src/main.rs"
+
+[dependencies]
